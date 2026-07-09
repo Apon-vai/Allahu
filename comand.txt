@@ -1,2 +1,7 @@
 
-
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Apon-vai/Allahu.git
+git push -u origin main
